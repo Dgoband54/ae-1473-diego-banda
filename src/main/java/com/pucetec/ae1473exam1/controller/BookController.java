@@ -21,12 +21,6 @@ public class BookController {
         this.bookService = bookService;
     }
 
-
-    @GetMapping("/example")
-    public String example() {
-        return "funciono";
-    }
-
     @PostMapping
     public BookResponse create(@RequestBody BookRequest request) {
         return bookService.create(request);
